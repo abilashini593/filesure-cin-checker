@@ -43,6 +43,8 @@ Everything runs **100% client-side** — no backend, database, auth, or external
 filesure-cin-checker/
 ├── public/
 │   └── favicon.svg
+├──ai-chats
+      └──chatgpt-review.md
 ├── src/
 │   ├── components/
 │   │   ├── ErrorMessage.tsx
