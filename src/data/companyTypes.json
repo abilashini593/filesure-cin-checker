@@ -1,0 +1,62 @@
+{
+  "PLC": {
+    "name": "Public Limited Company",
+    "category": "Standard",
+    "description": "Company limited by shares that may offer securities to the public and be listed on a recognised stock exchange."
+  },
+  "PTC": {
+    "name": "Private Limited Company",
+    "category": "Standard",
+    "description": "Privately held company that restricts share transfers and cannot invite the public to subscribe to its securities."
+  },
+  "OPC": {
+    "name": "One Person Company",
+    "category": "Standard",
+    "description": "Private company incorporated with a single member under the Companies Act, 2013."
+  },
+  "NPL": {
+    "name": "Not-for-Profit / Section 8 Company",
+    "category": "Non-Profit",
+    "description": "Licensed company (formerly Section 25) formed for charitable, educational, scientific, art, sports, or social objectives."
+  },
+  "GOI": {
+    "name": "Government of India Company",
+    "category": "Government",
+    "description": "Enterprise where at least 51% of paid-up share capital is held by the Central Government."
+  },
+  "SGC": {
+    "name": "State Government Company",
+    "category": "Government",
+    "description": "Enterprise where at least 51% of paid-up share capital is held by one or more State Governments."
+  },
+  "FTC": {
+    "name": "Subsidiary of a Foreign Company (Private)",
+    "category": "Foreign Subsidiary",
+    "description": "Private company incorporated in India that functions as a subsidiary of a foreign body corporate."
+  },
+  "FLC": {
+    "name": "Financial Lease / Foreign Public Company",
+    "category": "Specialised",
+    "description": "MCA classification used for public financial leasing companies (also referenced in legacy MCA guides as foreign subsidiary public)."
+  },
+  "GAP": {
+    "name": "General Association (Public)",
+    "category": "Guarantee / Association",
+    "description": "Public company limited by guarantee, typically structured as a trade body, chamber, or association."
+  },
+  "GAT": {
+    "name": "General Association (Private)",
+    "category": "Guarantee / Association",
+    "description": "Private company limited by guarantee, typically formed for private association or membership objectives."
+  },
+  "ULL": {
+    "name": "Public Company with Unlimited Liability",
+    "category": "Unlimited Liability",
+    "description": "Public company where members' liability for company debts is not limited by shares or guarantee."
+  },
+  "ULT": {
+    "name": "Private Company with Unlimited Liability",
+    "category": "Unlimited Liability",
+    "description": "Private company where members' liability for company debts is unlimited."
+  }
+}
